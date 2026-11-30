@@ -1,0 +1,7 @@
+.pb-okhta-landing-001-git-request.json
+.pb-okhta-landing-001-git-request.tmp
+__pycache__/
+.venv/
+.env
+data/
+runtime/
