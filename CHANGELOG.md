@@ -57,3 +57,8 @@ Narrow recovery prepared; four new non-root regressions PASS. Exact command/hash
 
 ## OKHTA-CONTENT-1339
 - Save Alexander first-visit and FAQ packing advice: shorts, T-shirt, indoor shoes (socks allowed), water; own gloves and wraps optional for the first visit. No claim of free club equipment; design and other conditions unchanged.
+
+
+## OKHTA-PUSH-1375
+- Save published Alexander group schedules: children18:00–19:00 (60min), adults/teens19:00–20:15 (75min), Mon/Wed/Fri.
+- Add supplied Alexander portrait with exact accessible description and uncropped responsive display; preserve Thai boxing content.

@@ -8,3 +8,6 @@
 /* OKHTA-CONTENT-990: readable price labels at narrow widths. */
 .price-list{margin:24px 0}.price-list>div{padding:12px 0;border-bottom:1px solid var(--line)}.price-list dt{font-size:.85rem;overflow-wrap:anywhere}.price-list dd{margin:6px 0 0;font-weight:bold;color:var(--yellow);white-space:nowrap}.telegram-contact{margin-top:14px}
 @media(max-width:560px){.schedule-grid{grid-template-columns:1fr}.price-list dt{font-size:.9rem}}
+
+.coach-portrait{display:block;width:100%;height:200px;object-fit:contain;object-position:center;background:var(--panel);border-bottom:1px solid var(--line)}
+@media(max-width:560px){.coach-portrait{height:155px}}

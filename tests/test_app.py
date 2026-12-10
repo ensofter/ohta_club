@@ -93,8 +93,8 @@ class Content990Tests(unittest.TestCase):
             body=response.get_data(as_text=True)
             content=json.loads((Path(__file__).resolve().parents[1]/'content/site.json').read_text())
             boxing,thai=content['coaches']
-            self.assertEqual(boxing['children_schedule'],'Пн · Ср · Пт — 18:00')
-            self.assertEqual(boxing['schedule'],'Пн · Ср · Пт — 19:00')
+            self.assertEqual(boxing['children_schedule'],'Пн · Ср · Пт — 18:00–19:00 (60 минут)')
+            self.assertEqual(boxing['schedule'],'Пн · Ср · Пт — 19:00–20:15 (75 минут)')
             self.assertEqual(boxing['prices'],[['Взрослые · абонемент на месяц','6 000 ₽'],['Дети · абонемент на месяц','5 000 ₽'],['Разовое занятие','700 ₽'],['Индивидуальное занятие','2 000 ₽']])
             self.assertNotIn('prices',thai);self.assertIsNone(thai['price'])
             for text in ['Пробное групповое занятие по боксу у Александра — бесплатно для детей и взрослых','Бокс — Александр','Метро «Новочеркасская»','Санкт-Петербург, Большеохтинский проспект, 7к1','href="tel:+79500315040"','href="https://t.me/listsam"','Telegram — @listsam']:
