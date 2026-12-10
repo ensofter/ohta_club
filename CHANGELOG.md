@@ -53,3 +53,7 @@ Narrow recovery prepared; four new non-root regressions PASS. Exact command/hash
 
 ## OKHTA-SOURCE-001
 - Prepare a local checkpoint of the existing website sources, content, dependencies, application tests and used PNG/SVG assets; no behavior change or deployment.
+
+
+## OKHTA-CONTENT-1339
+- Save Alexander first-visit and FAQ packing advice: shorts, T-shirt, indoor shoes (socks allowed), water; own gloves and wraps optional for the first visit. No claim of free club equipment; design and other conditions unchanged.
