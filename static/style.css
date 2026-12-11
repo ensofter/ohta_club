@@ -11,3 +11,7 @@
 
 .coach-portrait{display:block;width:100%;height:200px;object-fit:contain;object-position:center;background:var(--panel);border-bottom:1px solid var(--line)}
 @media(max-width:560px){.coach-portrait{height:155px}}
+
+/* OKHTA-COACH-1406: equal coach hierarchy, compact pixel achievements. */
+.coach-card,.coach-copy{min-width:0}.coach-copy p.coach-description{flex:none;line-height:1.65}.coach-achievements{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;list-style:none;padding:0;margin:8px 0 20px}.coach-achievements li{border:1px solid var(--line);border-left:3px solid var(--yellow);box-shadow:3px 3px 0 #151619;padding:12px;font:.8rem/1.5 'Courier New',monospace;overflow-wrap:anywhere}.coach-biography{border-block:1px solid var(--line);margin-bottom:20px}.coach-biography summary{font-size:.9rem}.coach-biography summary:focus-visible{outline:2px solid var(--yellow);outline-offset:3px}.coach-biography ul{padding-left:20px;font-size:.85rem;line-height:1.6}.coach-biography li{margin-bottom:10px;overflow-wrap:anywhere}.coach-copy .coach-biography p{flex:none}.coach-copy>.coach-toggle{margin-top:auto}
+@media(max-width:560px){.coach-grid{grid-template-columns:1fr}.coach-copy{padding:18px}.coach-copy p:not(.eyebrow){font-size:.9rem}.coach-copy h3{font-size:1.6rem}.coach-copy .eyebrow{min-height:0}.coach-achievements{grid-template-columns:1fr}.coach-copy .button{font-size:.85rem}}

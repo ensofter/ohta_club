@@ -62,3 +62,15 @@ Narrow recovery prepared; four new non-root regressions PASS. Exact command/hash
 ## OKHTA-PUSH-1375
 - Save published Alexander group schedules: children18:00–19:00 (60min), adults/teens19:00–20:15 (75min), Mon/Wed/Fri.
 - Add supplied Alexander portrait with exact accessible description and uncropped responsive display; preserve Thai boxing content.
+
+
+## OKHTA-COACH-1406
+- Add owner-confirmed Alexander description, four achievements and accessible native biography disclosure. Preserve photo/alt and Thai content; use equal-width coach cards and single-column mobile layout.
+
+
+## OKHTA-COACH-1411
+- Replace Alexander short description with owner-supplied coaching-since-2005 wording; add fifth indicator «20+ лет тренерского опыта». Other achievements, biography, photo and Thai content unchanged.
+
+
+## OKHTA-PUSH-1415
+- Save published Alexander profile updates1402/1406/1411, including concise photo alt, five achievements and native biography disclosure.

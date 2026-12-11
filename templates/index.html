@@ -38,7 +38,10 @@
   {% for coach in c.coaches %}
     <article class="coach-card">
       {% if coach.portrait %}<img class="coach-portrait" src="{{ url_for('static', filename=coach.portrait) }}" alt="{{ coach.portrait_alt }}" width="604" height="913" loading="lazy" decoding="async">{% else %}<div class="portrait-placeholder" aria-label="Фото тренера пока нет"><span aria-hidden="true" class="pixel-person"></span><span>ФОТО СКОРО</span></div>{% endif %}
-      <div class="coach-copy"><p class="eyebrow">{{ coach.discipline }}</p><h3>{{ coach.name }}</h3><p>{{ coach.audience }}</p><a class="button outline coach-toggle" href="#detail-{{ coach.id }}" data-coach="{{ coach.id }}" aria-controls="detail-{{ coach.id }}">О тренировках <span>↗</span></a></div>
+      <div class="coach-copy"><p class="eyebrow">{{ coach.discipline }}</p><h3>{{ coach.name }}</h3><p>{{ coach.audience }}</p>{% if coach.card_description %}<p class="coach-description">{{ coach.card_description }}</p>{% endif %}
+      {% if coach.achievements %}<ul class="coach-achievements" aria-label="Достижения тренера">{% for achievement in coach.achievements %}<li>{{ achievement }}</li>{% endfor %}</ul>{% endif %}
+      {% if coach.biography %}<details class="coach-biography"><summary>Подробнее о тренере</summary><p>{{ coach.biography_title }}</p><ul>{% for item in coach.biography %}<li>{{ item }}</li>{% endfor %}</ul></details>{% endif %}
+      <a class="button outline coach-toggle" href="#detail-{{ coach.id }}" data-coach="{{ coach.id }}" aria-controls="detail-{{ coach.id }}">О тренировках <span>↗</span></a></div>
     </article>
   {% endfor %}
   </div>
